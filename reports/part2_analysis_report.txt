@@ -1,0 +1,37 @@
+PART II: DEFINING FINANCIAL KPIs AND CREATING DASHBOARD
+============================================================
+
+1. FINANCIAL KPIs DEFINITION
+----------------------------------------
+Total Records: 4099
+Valid Records: 3049
+Data Completeness: 74.4%
+
+Department-wise Financial Loss Analysis:
+------------------------------
+Sales Department: $877,456.39
+Manufacturing Department: $742,300.00
+Logistics Department: $375,050.00
+Customer Support Department: $300,300.00
+
+Data Quality Metrics:
+------------------------------
+Field Completeness:
+  - amount_numeric: 84.9%
+  - date_of_payment_parsed: 85.9%
+  - paid_amount: 88.4%
+  - amount: 88.9%
+  - date_of_payment: 90.1%
+  - units: 90.6%
+  - seller_id: 92.0%
+  - buyer_comapny_name: 92.0%
+  - buyer_company_name: 92.1%
+  - employee_id: 94.1%
+  - product_code: 94.1%
+  - surname: 94.2%
+  - name: 94.2%
+  - country_of_payment: 94.2%
+  - sold_products: 95.2%
+
+Duplicate Record Rate: 0.1%
+Date Field Consistency: 85.9%

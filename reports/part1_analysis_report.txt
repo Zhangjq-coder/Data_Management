@@ -1,0 +1,50 @@
+PART I: LINKING DATA QUALITY ISSUES TO FINANCIAL LOSSES
+============================================================
+
+1. MISSING CUSTOMER DATA IN SALES
+----------------------------------------
+Records with missing customer data: 610
+Percentage of total records: 14.9%
+
+Average sales amount for complete records: $1,417.18
+Potential revenue loss due to missing customer data: $864,481.65
+
+2. DUPLICATE PRODUCT IDs IN MANUFACTURING
+----------------------------------------
+Records with duplicate Product Codes: 1142
+Number of duplicate Product Codes: 451
+  - 1aee78d7-fc17-4bd5-8245-f1c351dec161: 2 occurrences
+  - 73111157-20d4-4332-a607-ccf4233febc1: 2 occurrences
+  - 1908d189-01bc-47ba-b80e-8ee527b031e8: 2 occurrences
+  - 8db59347-af41-4f08-b896-8e8fec59b0cd: 2 occurrences
+  - a8103ed1-44a8-48f8-9dd4-87243e76c34e: 2 occurrences
+  - 08dcc225-b2a8-4954-9fad-fde68170b96b: 2 occurrences
+  - d01c01ea-7f1c-4579-bd0b-421125f27cb7: 2 occurrences
+  - e643194e-7a40-41b5-b2eb-7586ed8285be: 2 occurrences
+  - e3995392-753a-4d6e-bc2a-5c952c34b84d: 2 occurrences
+  - 69044cf9-f4cb-445c-a943-8976940a6c0a: 2 occurrences
+Potential cost due to duplicate product IDs: $742,300.00
+
+3. LATE SHIPMENT RECORDS IN LOGISTICS
+----------------------------------------
+Records with missing dates: 577
+Percentage of total records: 14.1%
+Potential cost due to date issues: $375,050.00
+
+4. INCOMPLETE FEEDBACK IN CUSTOMER SUPPORT
+----------------------------------------
+Records with missing name information: 462
+Percentage of total records: 11.3%
+Potential customer churn cost: $300,300.00
+
+============================================================
+FINANCIAL IMPACT SUMMARY
+============================================================
+1. Revenue loss from missing customer data: $864,481.65
+2. Cost from duplicate product IDs: $742,300.00
+3. Late shipment cost: $375,050.00
+4. Customer churn cost: $300,300.00
+
+============================================================
+TOTAL FINANCIAL IMPACT: $2,282,131.65
+============================================================

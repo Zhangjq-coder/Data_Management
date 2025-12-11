@@ -1,0 +1,52 @@
+TechWings Data Summary Report
+==================================================
+
+Report generated at: 2025-12-11 11:01:16.309508
+
+Data shape: (4099, 13)
+Total rows: 4099
+Total columns: 13
+
+Column names list:
+ 1. Paid Amount
+ 2. Country of payment
+ 3. Date of payment
+ 4. Name
+ 5. Surname 
+ 6. Employee ID 
+ 7. Seller ID
+ 8. Sold Products
+ 9. Product Code
+10. Units
+11. Amount
+12. Buyer Comapny name
+13. Buyer Company name
+
+Missing values statistics:
+----------------------------------------
+Column Name                Missing     Rate
+----------------------------------------
+Paid Amount                    477     11.6%
+Country of payment             236      5.8%
+Date of payment                404      9.9%
+Name                           237      5.8%
+Surname                        238      5.8%
+Employee ID                    242      5.9%
+Seller ID                      326      8.0%
+Sold Products                  197      4.8%
+Product Code                   240      5.9%
+Units                          385      9.4%
+Amount                         457     11.1%
+Buyer Comapny name             326      8.0%
+Buyer Company name             324      7.9%
+
+Duplicate values statistics:
+Total rows: 4099
+Unique rows: 4093
+Duplicate rows: 6
+Duplicate rate: 0.15%
+
+Data quality overview:
+Total cells: 53287
+Missing cells: 4089
+Overall missing rate: 7.67%
